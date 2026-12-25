@@ -1,0 +1,407 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Sagar Medical And General Store</title>
+
+    <meta name="description" content="Sagar Medical And General Store, Omerga Bazar, Osmanabad, Maharashtra. Enquire about healthcare and general store products.">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<header id="home">
+
+    <div class="logo">
+        Sagar<span>Medical</span>
+    </div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#overview">Overview</a>
+        <a href="#products">Products</a>
+        <a href="#photos">Photos</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <a href="#contact" class="login">Contact Us</a>
+
+</header>
+
+
+<!-- HERO SECTION -->
+
+<section class="hero">
+
+    <div class="hero-content">
+
+        <h1>Sagar Medical And General Store</h1>
+
+        <div class="rating">
+            ★ 6.0 | 1 Rating
+        </div>
+
+        <p class="category">
+            Chemists | General Store
+        </p>
+
+        <p class="location">
+            📍 Omerga Bazar, Osmanabad
+        </p>
+
+        <p class="open">
+            🟢 Open until 11:11 PM
+        </p>
+
+        <div class="buttons">
+
+            <a href="tel:9270539486" class="btn green">
+                ☎ Show Number
+            </a>
+
+            <a href="#products" class="btn blue">
+                Best Deal
+            </a>
+
+            <a href="#" class="btn whatsapp" id="whatsappLink">
+                WhatsApp
+            </a>
+
+        </div>
+
+    </div>
+
+
+    <div class="hero-image">
+
+        <div class="medical-icon">✚</div>
+
+        <h2>Your Health, Our Priority</h2>
+
+        <p>Your neighbourhood medical and general store.</p>
+
+    </div>
+
+</section>
+
+
+<!-- NAVIGATION TABS -->
+
+<div class="tabs">
+
+    <a href="#overview">Overview</a>
+    <a href="#photos">Photos</a>
+    <a href="#quickinfo">Quick Info</a>
+    <a href="#products">Explore</a>
+    <a href="#reviews">Reviews</a>
+
+</div>
+
+
+<!-- OVERVIEW -->
+
+<section class="section" id="overview">
+
+    <h2>Overview</h2>
+
+    <div class="overview-box">
+
+        <h3>Welcome to Sagar Medical And General Store</h3>
+
+        <p>
+            Sagar Medical And General Store is located at
+            Omerga Bazar, Osmanabad, Maharashtra.
+
+            We provide a convenient place to enquire about
+            medicines, healthcare essentials and general
+            medical products.
+
+        </p>
+
+        <div class="rating-large">
+            ★ 6.0
+            <span>Based on 1 Rating</span>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- PHOTOS -->
+
+<section class="section" id="photos">
+
+    <h2>Photos</h2>
+
+    <p class="subtitle">Our Medical Store Gallery</p>
+
+    <div class="gallery">
+
+        <div class="photo">
+
+            <img src="images/store1.jpg.png"
+                 alt="Sagar Medical store front">
+
+            <p>Store Front</p>
+
+        </div>
+
+        <div class="photo">
+
+            <img src="images/store2.jpg.png"
+                 alt="Medical store interior">
+
+            <p>Store Interior</p>
+
+        </div>
+
+        <div class="photo">
+
+            <img src="images/store3.jpg.png"
+                 alt="Medical products">
+
+            <p>Medical Products</p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- QUICK INFORMATION -->
+
+<section class="section" id="quickinfo">
+
+    <h2>Quick Information</h2>
+
+    <div class="info-grid">
+
+        <div class="info-card">
+
+            <h3>📍 Address</h3>
+
+            <p>
+                Opposite Street Stand, Main Road,
+                Omerga Bazar, Osmanabad – 413606,
+                Maharashtra, India.
+            </p>
+
+        </div>
+
+        <div class="info-card">
+
+            <h3>⭐ Rating</h3>
+
+            <p>6.0 Star Rating</p>
+            <p>1 Rating</p>
+
+        </div>
+
+        <div class="info-card">
+
+            <h3>🏥 Category</h3>
+
+            <p>Chemists</p>
+            <p>General Store</p>
+
+        </div>
+
+        <div class="info-card">
+
+            <h3>🕒 Opening Hours</h3>
+
+            <p>Listed open until 11:11 PM.</p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- PRODUCTS -->
+
+<section class="section" id="products">
+
+    <h2>Explore Products</h2>
+
+    <p class="subtitle">
+        Search for healthcare and general store products.
+        Contact the store to confirm availability.
+    </p>
+
+    <div class="search-area">
+
+        <input
+            type="text"
+            id="searchInput"
+            placeholder="Search medicines or products..."
+        >
+
+        <button type="button" onclick="searchProducts()">
+            Search
+        </button>
+
+    </div>
+
+    <div id="productList" class="product-grid"></div>
+
+</section>
+
+
+<!-- REVIEWS -->
+
+<section class="section" id="reviews">
+
+    <h2>Customer Reviews</h2>
+
+    <div class="review-box">
+
+        <h3>★★★★★ 6.0</h3>
+
+        <p>Overall rating: 6 out of 6</p>
+
+        <p>1 Rating listed on Justdial.</p>
+
+        <p class="subtitle">
+            Customer review comments are not available
+            in the supplied information.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- CONTACT -->
+
+<section class="section contact-section" id="contact">
+
+    <h2>Contact Sagar Medical And General Store</h2>
+
+    <div class="contact-container">
+
+
+        <!-- CONTACT DETAILS -->
+
+        <div class="contact-details">
+
+            <h3>Store Details</h3>
+
+            <p>
+                <b>Store Name:</b><br>
+                Sagar Medical And General Store
+            </p>
+
+            <p>
+                <b>Address:</b><br>
+                Opposite Street Stand, Main Road,
+                Omerga Bazar, Osmanabad – 413606,
+                Maharashtra, India.
+            </p>
+
+            <p>
+                <b>Opening Information:</b><br>
+                Open until 11:11 PM (as listed).
+            </p>
+
+            <p>
+                <b>Phone:</b><br>
+                <a href="tel:9270539486">9270539486</a>
+            </p>
+
+            <a href="#" id="contactWhatsApp" class="btn whatsapp">
+                Chat on WhatsApp
+            </a>
+
+            <a
+                href="https://www.google.com/maps/search/?api=1&query=Opposite+Street+Stand+Main+Road+Omerga+Bazar+Osmanabad+413606+Maharashtra+India"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn blue"
+            >
+                Get Directions
+            </a>
+
+        </div>
+
+
+        <!-- CONTACT FORM -->
+
+        <div class="contact-form">
+
+            <h3>Send an Enquiry</h3>
+
+            <form id="enquiryForm">
+
+                <input
+                    type="text"
+                    id="name"
+                    placeholder="Your Name"
+                    required
+                >
+
+                <input
+                    type="tel"
+                    id="mobile"
+                    placeholder="Mobile Number"
+                    pattern="[0-9]{10}"
+                    maxlength="10"
+                    required
+                >
+
+                <textarea
+                    id="message"
+                    placeholder="Write Your Message"
+                    required
+                ></textarea>
+
+                <button type="submit">
+                    Send Enquiry
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer>
+
+    <h2>Sagar Medical And General Store</h2>
+
+    <p>
+        Omerga Bazar, Osmanabad,
+        Maharashtra – 413606
+    </p>
+
+    <p>
+        © 2026 Sagar Medical And General Store
+    </p>
+
+    <a href="#home">Back to Top ↑</a>
+
+</footer>
+
+
+<!-- JAVASCRIPT -->
+
+<script src="script.js"></script>
+
+</body>
+</html>
